@@ -39,4 +39,18 @@ These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're u
 
 * convert_keras_models.py - iterates over the files in a folder and converts HDF5 models to JSON format
 
+* convert_keras_to_coreml.py - converts keras model to Apple's coreml format. To use this, you have to install Apple's coreml-tools
+
+* convert_keras_to_coreml_wquant.py - converts keras model to coreml with quantization. To use this, you have to install coreml-tools
+
+* extract_tfdataset.py - extracts binary tensorflow dataset to a folder with subfolders
+
+* merge_checkpoint_model.py - load weight corrections created by Scarab and update HDF5 model with the changes
+
+* profile_inference_cifar10.py -
+
+* profile_inference_rps.py
+
+* prune_checkpoint_model.py - 
+
 ### pyTorch
