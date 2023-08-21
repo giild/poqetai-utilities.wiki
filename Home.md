@@ -24,3 +24,19 @@ We recommend using Conda and virtual environments. There are example Conda confi
 
 
 ## Scripts
+
+These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're using a newer version, there might be bugs or compatibility issues. If you find a bug, please submit an issue ticket with the details.
+
+### Tensorflow
+
+* ActivationDetails.py - class encapsulates profile data for 1 record against 1 model
+
+* JsonWriter.py - converts data to JSON format
+
+* LayerActivation.py - class encapsulates the layer output with the layer metadata
+
+* convert_keras_h5_to_json.py - reads a binary HDF5 model file and saves it in JSON format
+
+* convert_keras_models.py - iterates over the files in a folder and converts HDF5 models to JSON format
+
+### pyTorch
