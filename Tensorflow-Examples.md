@@ -26,6 +26,26 @@ python convert_keras_models.py my_checkpoint_files json_checkpoint_files
 5. version of the model
 6. short description
 
-python convert_keras_to_coreml.py final_model.h5 final_model myname mit 1.0 "short description"
+python convert_keras_to_coreml.py final_model.h5 final_model "john doe" mit 1.0 "short description"
+
+You should be able to open the model with coreml or xcode.
 
 ## Convert_keras_to_coreml_wquant.py
+
+#### Command arguments:
+1. input model file
+2. output filename
+3. author
+4. license
+5. version of the model
+6. short description
+
+python convert_keras_to_coreml_wquant.py final_model.h5 final_model "john doe" mit 1.0 "short description"
+
+## Extract_tfdataset.py
+
+#### Command arguments:
+1. tensorflow dataset name
+2. ourput directory
+
+python extract_tfdataset.py cifar10 ~/tensorflow_datasets/cifar10_unpacked
