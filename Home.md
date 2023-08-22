@@ -56,3 +56,10 @@ These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're u
 ### pyTorch
 
 Future release
+
+## References
+
+If you want to learn why quantizing models is desirable.
+
+[![Quantizing Models](http://img.youtube.com/vi/TPcXVJ1VSRI/0.jpg)](https://www.youtube.com/watch?v=TPcXVJ1VSRI)
+
