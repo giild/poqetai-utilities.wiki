@@ -19,9 +19,9 @@ Future release
 
 ## Conda configuration
 
-We recommend using Conda and virtual environments. There are example Conda configuration files for MacOS and Windows in the config folder. Scarab is a MacOS app, but we provide Windows configuration for convenience.
+We recommend using Conda and virtual environments. There are example Conda configuration files for MacOS and Windows in the config folder. Scarab is a MacOS app, but we provide Windows configuration for convenience. If you need help installing Tensorflow on Apple Silicon Macbook, follow the youtube video in the link by Jeff Heaton
 
-
+![Install Tensorflow on MacOS](https://www.youtube.com/watch?v=o4-bI_iZKPA)
 
 ## Scripts
 
@@ -54,3 +54,5 @@ These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're u
 * prune_checkpoint_model.py - load weight corrections and prune layer weights by setting them to zero
 
 ### pyTorch
+
+Future release
