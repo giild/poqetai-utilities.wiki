@@ -25,7 +25,7 @@ We recommend using Conda and virtual environments. There are example Conda confi
 
 ## Scripts
 
-These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're using a newer version, there might be bugs or compatibility issues. If you find a bug, please submit an issue ticket with the details.
+These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're using a newer version, there might be bugs or compatibility issues. If you find a bug, please submit an issue ticket with the details. For detailed examples are in the samples page https://github.com/giild/Scarab-utilities/wiki/Tensorflow-Examples
 
 ### Tensorflow
 
