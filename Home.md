@@ -21,7 +21,7 @@ Future release
 
 We recommend using Conda and virtual environments. There are example Conda configuration files for MacOS and Windows in the config folder. Scarab is a MacOS app, but we provide Windows configuration for convenience. If you need help installing Tensorflow on Apple Silicon Macbook, follow the youtube video in the link by Jeff Heaton
 
-[![Apple Silicon Install](https://www.youtube.com/watch?v=o4-bI_iZKPA)](https://www.youtube.com/watch?v=o4-bI_iZKPA)
+[![Apple Silicon Install](http://img.youtube.com/vi/o4-bI_iZKPA/0.jpg)](https://www.youtube.com/watch?v=o4-bI_iZKPA)
 
 ## Scripts
 
