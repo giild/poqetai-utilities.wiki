@@ -81,3 +81,11 @@ python profile_inference_cifar10.py weights.10.h5 cifar10_e10_test04747_inf.json
 4. epoch
 
 python profile_inference_rps.py weights.15.h5 rps_e15_01_inf.json 15
+
+## Prune_checkpoint_model.py
+
+#### Command arguments:
+1. keras model
+2. weight changes
+
+python prune_checkpoint_model.py final_model.h5 weight_changes.json
