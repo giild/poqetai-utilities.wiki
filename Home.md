@@ -1,6 +1,6 @@
 # Welcome to the Scarab-utilities
 
-Python is most popular language for building machine learning models. We provide utilities for Tensorflow to make it easier for developers. A lot of boilerplate code is repetative and doesn't need to be written from scratch every time.
+Python is most popular language for building machine learning models. We provide utilities for Tensorflow to make it easier for developers. A lot of boilerplate code is repetative and doesn't need to be written from scratch every time. Over time, we will generalize the scripts and keep improving them. Some of the scripts are hard coded to specific Tensorflow Datasets. ML frameworks move fast and breaking changes happen.
 
 ## Requirements
 
