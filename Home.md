@@ -29,7 +29,7 @@ These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're u
 
 ### Tensorflow
 
-* ActivationDetails.py - class encapsulates profile data for 1 record against 1 model
+* ActivationDetails.py - class encapsulates profile data for 1 record against 1 model. It's used by profiling scripts.
 
 * JsonWriter.py - converts data to JSON format
 
