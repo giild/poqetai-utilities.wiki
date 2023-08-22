@@ -51,3 +51,33 @@ The script uses shape 1,300,300,3 for the input. If your model takes a different
 2. ourput directory
 
 python extract_tfdataset.py cifar10 ~/tensorflow_datasets/cifar10_unpacked
+
+Script assumes the dataset is in Tensorflow Dataset format.
+
+## Merge_checkpoint_model.py
+
+#### Command arguments:
+1. keras model
+2. weight changes
+
+python merge_checkpoint_model.py my_final_model.h5 weight_changes.json 
+
+## Profile_inference_cifar10.py
+
+#### Command arguments:
+1. model file
+2. record name
+3. output result filename
+4. epoch
+
+python profile_inference_cifar10.py weights.10.h5 cifar10_e10_test04747_inf.json 10
+
+## Profile_inference_rps.py
+
+#### Command arguments:
+1. model file
+2. record name
+3. output result filename
+4. epoch
+
+python profile_inference_rps.py weights.15.h5 rps_e15_01_inf.json 15
