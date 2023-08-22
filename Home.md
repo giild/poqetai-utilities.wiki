@@ -47,10 +47,10 @@ These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're u
 
 * merge_checkpoint_model.py - load weight corrections created by Scarab and update HDF5 model with the changes
 
-* profile_inference_cifar10.py -
+* profile_inference_cifar10.py - profile a model with Cifar10 dataset and save the layer output activations
 
-* profile_inference_rps.py
+* profile_inference_rps.py - profile a model with rockpaperscissors dataset and save the layer output activations
 
-* prune_checkpoint_model.py - 
+* prune_checkpoint_model.py - load weight corrections and prune layer weights by setting them to zero
 
 ### pyTorch
