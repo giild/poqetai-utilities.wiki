@@ -6,6 +6,16 @@
 1. input model filename
 2. output model filename
 
-**python convert_keras_h5_to_json.py weights.01.h5 json_weights.01.json**
+python convert_keras_h5_to_json.py weights.01.h5 json_weights.01.json
 
 ## Convert_keras_models.py
+
+#### Command arguments:
+1. input directory
+2. output directory
+
+python convert_keras_models.py my_checkpoint_files json_checkpoint_files
+
+## Convert_keras_to_coreml.py
+
+#### Command arguments:
