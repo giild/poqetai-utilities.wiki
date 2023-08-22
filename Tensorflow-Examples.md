@@ -28,7 +28,7 @@ python convert_keras_models.py my_checkpoint_files json_checkpoint_files
 
 python convert_keras_to_coreml.py final_model.h5 final_model "john doe" mit 1.0 "short description"
 
-You should be able to open the model with coreml or xcode.
+The script uses shape 1,300,300,3 for the input. If your model takes a different shape for input, you will need to change line 28 so it matches.
 
 ## Convert_keras_to_coreml_wquant.py
 
@@ -41,6 +41,8 @@ You should be able to open the model with coreml or xcode.
 6. short description
 
 python convert_keras_to_coreml_wquant.py final_model.h5 final_model "john doe" mit 1.0 "short description"
+
+The script uses shape 1,300,300,3 for the input. If your model takes a different shape for input, you will need to change line 28 so it matches.
 
 ## Extract_tfdataset.py
 
