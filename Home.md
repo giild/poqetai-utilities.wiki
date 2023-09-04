@@ -53,6 +53,8 @@ These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're u
 
 * prune_checkpoint_model.py - load weight corrections and prune layer weights by setting them to zero
 
+**Note:  Tensorflow uses Keras. The keras team is planning to deprecate Keras and replace it with keras_core. When keras_core has matured and stabilized, the utilities will be updated to support the new API and model format.**
+
 ### pyTorch
 
 Future release
