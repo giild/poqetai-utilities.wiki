@@ -1,4 +1,4 @@
-# Welcome to the Scarab-utilities
+# Welcome to the pocketai-utilities
 
 Python is most popular language for building machine learning models. We provide utilities for Tensorflow to make it easier for developers. A lot of boilerplate code is repetative and doesn't need to be written from scratch every time. Over time, we will generalize the scripts and keep improving them. Some of the scripts are hard coded to specific Tensorflow Datasets. ML frameworks move fast and breaking changes happen.
 
@@ -19,7 +19,7 @@ Future release
 
 ## Conda configuration
 
-We recommend using Conda and virtual environments. There are example Conda configuration files for MacOS and Windows in the config folder. Scarab is a MacOS app, but we provide Windows configuration for convenience. If you need help installing Tensorflow on Apple Silicon Macbook, follow the youtube video in the link by Jeff Heaton
+We recommend using Conda and virtual environments. There are example Conda configuration files for MacOS and Windows in the config folder. pocketai is a MacOS app, but we provide Windows configuration for convenience. If you need help installing Tensorflow on Apple Silicon Macbook, follow the youtube video in the link by Jeff Heaton
 
 [![Apple Silicon Install](http://img.youtube.com/vi/o4-bI_iZKPA/0.jpg)](https://www.youtube.com/watch?v=o4-bI_iZKPA)
 
