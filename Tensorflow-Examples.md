@@ -1,5 +1,16 @@
 # Example commands for Tensorflow Utilities
 
+## cifar10_rename_checkpoints.py
+
+#### Command arguments:
+1. input directory
+
+python cifar10_rename_checkpoints.py ./checkpoints/hdf5
+
+### Usage
+
+If your checkpoint files do not have the accuracy or loss in the filename, look at the script to write your own custom rename script.
+
 ## Convert_keras_h5_to_json.py
 
 #### Command arguments:
