@@ -7,7 +7,7 @@
 
 python cifar10_rename_checkpoints.py ./checkpoints/hdf5
 
-### Usage
+#### Usage
 
 Iterates over checkpoint files in a folder to rename them with accuracy and loss. If your checkpoint files don't have the accuracy or loss in the filename, look at the script to write your own custom script.
 
@@ -18,7 +18,7 @@ Iterates over checkpoint files in a folder to rename them with accuracy and loss
 
 python cifar10_rename_h5cpt.py ./checkpoints/hdf5/weights.01.h5
 
-### Usage
+#### Usage
 
 Runs validation on the training and test dataset first and then renames the file with accuracy and loss.
 
