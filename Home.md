@@ -37,6 +37,10 @@ These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're u
 
 * LayerActivation.py - class encapsulates the layer output with the layer metadata
 
+* cifar10_rename_h5cpt.py - load HDF5 model, validate against training and test dataset and rename the file
+
+* cifar10_rename_checkpoints.py - validates checkpoint files in a folder and renames them with accuracy and loss
+
 * convert_keras_h5_to_json.py - reads a binary HDF5 model file and saves it in JSON format
 
 * convert_keras_models.py - iterates over the files in a folder and converts HDF5 models to JSON format
