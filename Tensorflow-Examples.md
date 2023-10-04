@@ -11,6 +11,17 @@ python cifar10_rename_checkpoints.py ./checkpoints/hdf5
 
 If your checkpoint files do not have the accuracy or loss in the filename, look at the script to write your own custom rename script.
 
+## cifar10_rename_h5cpt.py
+
+#### Command arguments:
+1. input filename
+
+python cifar10_rename_h5cpt.py ./checkpoints/hdf5/weights.01.h5
+
+### Usage
+
+Runs validation on the training and test dataset first and then renames the file with accuracy and loss.
+
 ## Convert_keras_h5_to_json.py
 
 #### Command arguments:
