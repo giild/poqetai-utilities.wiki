@@ -30,6 +30,10 @@ Runs validation on the training and test dataset first and then renames the file
 
 python convert_keras_h5_to_json.py weights.01.h5 json_weights.01.json
 
+#### Usage
+
+Loads Tensorflow HDF5 model and converts it to JSON format. This makes it so you can read it from any programming language or platform without having to worry if Google supports it or not.
+
 ## Convert_keras_models.py
 
 #### Command arguments:
@@ -37,6 +41,10 @@ python convert_keras_h5_to_json.py weights.01.h5 json_weights.01.json
 2. output directory
 
 python convert_keras_models.py my_checkpoint_files json_checkpoint_files
+
+#### Usage
+
+Scans the files in a folder for .h5 and converts them all to JSON format.
 
 ## Convert_keras_to_coreml.py
 
