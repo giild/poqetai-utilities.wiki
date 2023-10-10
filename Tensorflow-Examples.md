@@ -92,6 +92,10 @@ Script assumes the dataset is in Tensorflow Dataset format.
 
 python merge_checkpoint_model.py my_final_model.h5 weight_changes.json 
 
+#### Usage
+
+Update a h5 model with the changes calculated by pocket ai. This produces a new version with modified weights that you can use to validate or continue training.
+
 ## Profile_inference_cifar10.py
 
 #### Command arguments:
