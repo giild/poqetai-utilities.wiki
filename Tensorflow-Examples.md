@@ -116,7 +116,11 @@ Update a h5 model with the changes calculated by pocket ai. This produces a new 
 3. output result filename
 4. epoch
 
-python profile_inference_cifar10.py weights.10.h5 cifar10_e10_test04747_inf.json 10
+python profile_inference_cifar10.py weights.10.h5 test04747 cifar10_e10_test04747_inf.json 10
+
+#### Usage
+
+Example shows how to profile models trained with Cifar10 dataset. It loads a model, cifar10 dataset, finds the image, runs predict and saves the layer output to a JSON file. The profile makes it easier to visualize how different images activate the layers.
 
 ## Profile_inference_rps.py
 
@@ -127,6 +131,10 @@ python profile_inference_cifar10.py weights.10.h5 cifar10_e10_test04747_inf.json
 4. epoch
 
 python profile_inference_rps.py weights.15.h5 rps_e15_01_inf.json 15
+
+#### Usage
+
+Example shows how to profile models trained with rockpaperscissor dataset. It loads a model, rockpaperscissor dataset, finds the image, runs predict and saves the layer output to a JSON file. The profile makes it easier to visualize how different images activate the layers.
 
 ## Prune_checkpoint_model.py
 
