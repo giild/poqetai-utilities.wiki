@@ -143,3 +143,7 @@ Example shows how to profile models trained with rockpaperscissor dataset. It lo
 2. weight changes
 
 python prune_checkpoint_model.py final_model.h5 weight_changes.json
+
+#### Usage
+
+Loads tensorflow H5 model, updates the weights and saves a new version with the corrections. This makes it easier to debug regressions and identify which layer weights are more important.
