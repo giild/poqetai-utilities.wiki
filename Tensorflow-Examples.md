@@ -74,6 +74,10 @@ python convert_keras_to_coreml_wquant.py final_model.h5 final_model "john doe" m
 
 The script uses shape 1,300,300,3 for the input. If your model takes a different shape for input, you will need to change line 28 so it matches.
 
+#### Usage
+
+When you want to use the model from Swift language with Apple's CoreML, you need to convert the model. The script will open the h5 file and convert it to coreml format with quantization.
+
 ## Extract_tfdataset.py
 
 #### Command arguments:
@@ -83,6 +87,10 @@ The script uses shape 1,300,300,3 for the input. If your model takes a different
 python extract_tfdataset.py cifar10 ~/tensorflow_datasets/cifar10_unpacked
 
 Script assumes the dataset is in Tensorflow Dataset format.
+
+#### Usage
+
+If you want to browse the test data from pocket ai, it needs to be on your local drive. If the data is already in folder format, you don't need to run the script. If the dataset is in tensorflow dataset binary format, you'll need to extract the images.
 
 ## Merge_checkpoint_model.py
 
