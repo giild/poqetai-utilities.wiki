@@ -60,6 +60,10 @@ python convert_keras_to_coreml.py final_model.h5 final_model "john doe" mit 1.0 
 
 The script uses shape (1,300,300,3) for the input. If your model takes a different shape for input, you'll need to change line 28 to match.
 
+#### Usage
+
+When you want to use the model from Swift language with Apple's CoreML, you need to convert the model. The script will open the h5 file and convert it to coreml format without quantization.
+
 ## Convert_keras_to_coreml_wquant.py
 
 #### Command arguments:
