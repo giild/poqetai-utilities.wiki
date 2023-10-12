@@ -82,6 +82,17 @@ The script uses shape 1,300,300,3 for the input. If your model takes a different
 
 When you want to use the model from Swift language with Apple's CoreML, you need to convert the model. The script will open the h5 file and convert it to coreml format with quantization.
 
+## Convert_kerash5_to_pb.py
+
+#### Command arguments:
+1. input filename
+
+python convert_kerash5_to_pb.py my_checkpointmodel.h5
+
+#### Usage
+
+Converts a HDF5 model file to protocol buffer format. Quick and easy utility to avoid writing boilerplate code.
+
 ## Extract_tfdataset.py
 
 #### Command arguments:
