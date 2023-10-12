@@ -50,6 +50,8 @@ These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're u
 
 * convert_keras_to_coreml_wquant.py - converts keras model to coreml with quantization. To use this, you have to install coreml-tools
 
+* convert_kerash5_to_pb.py - converts keras h5 model to pb format. Protocol buffer format is the other format tensorflow supports. It is a folder with the files for the model.
+
 * extract_tfdataset.py - extracts binary tensorflow dataset to a folder with subfolders
 
 * merge_checkpoint_model.py - load weight corrections created by Scarab and update HDF5 model with the changes
