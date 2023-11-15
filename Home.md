@@ -1,7 +1,7 @@
-![pocketai Icon](https://github.com/giild/pocketaiApp/blob/main/images/pocketai_256.png)
-![pocketai lite Icon](https://github.com/giild/pocketaiApp/blob/main/images/pocketai-lite_256.png)
+![pocketai Icon](https://github.com/giild/poqetaiApp/blob/main/images/pocketai_256.png)
+![pocketai lite Icon](https://github.com/giild/poqetaiApp/blob/main/images/pocketai-lite_256.png)
 
-# Welcome to the pocketai-utilities
+# Welcome to the poqetai-utilities
 
 Python is most popular language for building machine learning models. We provide utilities for Tensorflow to make it easier for developers. A lot of boilerplate code is repetative and doesn't need to be written from scratch every time. Over time, we will generalize the scripts and keep improving them. Some of the scripts are hard coded to specific Tensorflow Datasets. ML frameworks move fast and breaking changes happen.
 
@@ -28,7 +28,7 @@ We recommend using Conda and virtual environments. There are example Conda confi
 
 ## Scripts
 
-These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're using a newer version, there might be bugs or compatibility issues. If you find a bug, please submit an issue ticket with the details. For detailed examples are in the samples page https://github.com/giild/pocketai-utilities/wiki/Tensorflow-Examples
+These scripts have been tested with python 3.10 and Tensorflow 2.10. If you're using a newer version, there might be bugs or compatibility issues. If you find a bug, please submit an issue ticket with the details. For detailed examples are in the samples page https://github.com/giild/poqetai-utilities/wiki/Tensorflow-Examples
 
 ### Tensorflow
 
