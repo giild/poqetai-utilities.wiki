@@ -22,7 +22,11 @@ Python is most popular language for building machine learning models. We provide
 
 [![Install homebrew](http://img.youtube.com/vi/p7hpi084Y_s/0.jpg)](https://www.youtube.com/watch?v=p7hpi084Y_s)
 
-2. Go to miniconda website and download the MacOS installer 
+2. Watch this video to install miniconda
+
+[![Install homebrew](http://img.youtube.com/vi/2Acht_5_HTo/0.jpg)](https://www.youtube.com/watch?v=2Acht_5_HTo)
+
+3. run conda env create -f environment-mac-211.yml
 
 ### pyTorch
 
