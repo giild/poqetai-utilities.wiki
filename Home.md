@@ -16,6 +16,14 @@ Python is most popular language for building machine learning models. We provide
 5. Python 3.10 or newer
 6. Tensorflow-deps for MacOS
 
+#### Installation with Miniconda
+
+1. Install Brew if you don't have it or have never heard of it. Go to https://brew.sh or follow the video below
+
+[![Install homebrew](http://img.youtube.com/vi/p7hpi084Y_s/0.jpg)](https://www.youtube.com/watch?v=p7hpi084Y_s)
+
+2. Go to miniconda website and download the MacOS installer 
+
 ### pyTorch
 
 Future release
