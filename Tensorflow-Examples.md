@@ -107,13 +107,14 @@ Script assumes the dataset is in Tensorflow Dataset format.
 
 If you want to browse the test data from pocket ai, it needs to be on your local drive. If the data is already in folder format, you don't need to run the script. If the dataset is in tensorflow dataset binary format, you'll need to extract the images.
 
-## Merge_checkpoint_model.py
+## Modify_checkpoint_model.py
 
 #### Command arguments:
 1. keras model
 2. weight changes
+3. name to save modified model
 
-python merge_checkpoint_model.py my_final_model.h5 weight_changes.json 
+python modify_checkpoint_model.py my_checkpoint_model.h5 weight_changes.json my_modified_model.h5
 
 #### Usage
 
